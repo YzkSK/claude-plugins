@@ -12,6 +12,11 @@
       "name": "code-quality",
       "source": "./plugins/code-quality",
       "description": "読みやすいコードを書くための実装指針と、可読性・保守性のレビュー"
+    },
+    {
+      "name": "dev-cycle",
+      "source": "./plugins/dev-cycle",
+      "description": "Issue から PR までの開発の流れを、機能ごとに進める"
     }
   ]
 }

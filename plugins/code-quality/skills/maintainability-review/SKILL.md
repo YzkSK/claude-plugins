@@ -5,7 +5,7 @@ description: Use when reviewing code for readability or maintainability, or when
 
 # 保守性レビュー
 
-バグ・安全性は ponytail-review の観点で見る。この skill は、バグではない可読性・保守性の指摘に基準を足す。
+この skill は、バグではない可読性・保守性の指摘だけを扱う。バグ・安全性は通常のコードレビュー(`dev-cycle:review` など)に任せる。
 
 ## 探すもの
 
@@ -31,7 +31,7 @@ description: Use when reviewing code for readability or maintainability, or when
 
 - 「共通化すべき」という指摘は、二つが同じ仕様変更で必ず一緒に変わるときだけ成り立つ。単位やラベルだけ違う短い関数は、偶然似ているだけなので対象にしない。
 - 修正案が元のコードより理解に時間がかかるなら、指摘を取り下げる。
-- `shortcut:` コメントで限界が書かれたものは、判断済みとして扱う。
+- `ponytail:` コメントで限界が書かれたものは、判断済みとして扱う。
 
 ## 出力
 
